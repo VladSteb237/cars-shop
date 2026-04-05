@@ -1,0 +1,38 @@
+[
+  {
+    "name": "bmw m4 competition",
+    "company": "BMW",
+    "description": "High-performance coupe with aggressive styling, twin-turbo power, premium interior materials, and sharp handling for drivers who want everyday comfort with true motorsport character.",
+    "featured": true,
+    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1600&q=80",
+    "price": 92000,
+    "clerkId": "clerkId"
+  },
+  {
+    "name": "mercedes-benz c63 s",
+    "company": "Mercedes-Benz",
+    "description": "Luxury sports sedan that combines bold AMG design, advanced cabin technology, fast acceleration, and a refined ride built for both city driving and long-distance comfort.",
+    "featured": true,
+    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1600&q=80",
+    "price": 98000,
+    "clerkId": "clerkId"
+  },
+  {
+    "name": "audi rs7 sportback",
+    "company": "Audi",
+    "description": "Elegant grand touring performance car with quattro all-wheel drive, a sleek fastback silhouette, a luxurious cockpit, and serious speed in all weather conditions.",
+    "featured": true,
+    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1600&q=80",
+    "price": 118000,
+    "clerkId": "clerkId"
+  },
+  {
+    "name": "ford mustang gt",
+    "company": "Ford",
+    "description": "Iconic muscle car with a powerful V8 feel, unmistakable road presence, modern infotainment, and a driver-focused cabin made for spirited weekend drives.",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1494905998402-395d579af36f?auto=format&fit=crop&w=1600&q=80",
+    "price": 61000,
+    "clerkId": "clerkId"
+  }
+]
